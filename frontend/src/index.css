@@ -1,0 +1,134 @@
+/* Dark Theme Base */
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: #121212; /* dark background */
+  color: #e0e0e0;      /* light gray text */
+}
+
+/* Container */
+.app-container {
+  padding: 32px;
+  max-width: 800px;
+  margin: 40px auto;
+  background: #1e1e1e;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.6);
+  display: flex;
+  flex-direction: column;
+  gap: 24px; /* spacing between sections */
+}
+
+/* Headings */
+h1 {
+  font-size: 2rem;
+  color: #90caf9;
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+/* Form Controls */
+.controls {
+  display: grid;
+  grid-template-columns: 120px 1fr; /* label + input */
+  gap: 12px 20px;
+  align-items: center;
+}
+
+.controls label {
+  text-align: right;
+  font-weight: 500;
+}
+
+.controls input,
+.controls textarea,
+.controls select {
+  width: 100%;
+  background: #2a2a2a;
+  color: #e0e0e0;
+  border: 1px solid #444;
+  border-radius: 6px;
+  padding: 8px;
+  font-size: 1rem;
+  box-sizing: border-box;
+  margin: 4px 0;
+}
+
+.controls input:focus,
+.controls textarea:focus,
+.controls select:focus {
+  border-color: #90caf9;
+  outline: none;
+  box-shadow: 0 0 5px #90caf9;
+}
+
+/* Button Row */
+.button-row {
+  grid-column: 1 / span 2; /* span full width */
+  display: flex;
+  justify-content: center;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 1rem;
+  background: #1976d2;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  color: white;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: #1565c0;
+}
+
+/* Error + Loading */
+.error {
+  color: #ef5350; /* red */
+  margin-top: 8px;
+}
+
+.loading {
+  color: #ffb74d; /* amber */
+  margin-top: 8px;
+  font-style: italic;
+}
+
+/* Results + Table */
+.summary {
+  text-align: center;
+  font-weight: 500;
+  color: #e0e0e0;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+  font-size: 0.95rem;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #2a2a2a;
+}
+
+th, td {
+  padding: 10px;
+  border: 1px solid #444;
+  text-align: center;
+}
+
+th {
+  background: #1976d2;
+  color: white;
+  font-weight: 600;
+}
+
+tr:nth-child(even) {
+  background: #242424;
+}
+
+tr:hover {
+  background: #333;
+}
