@@ -4,7 +4,6 @@ export default function Controls({ onRun }) {
   const [cacheSize, setCacheSize] = useState(3)
   const [policy, setPolicy] = useState('LRU')
   const [addresses, setAddresses] = useState('1 2 3 1 4 2 5')
-  const [save, setSave] = useState(false)
 
   const handleSubmit = e => {
     e.preventDefault()
@@ -16,7 +15,7 @@ export default function Controls({ onRun }) {
 
     if (!parsed.length) return alert('Enter valid integers')
 
-    onRun({ cacheSize: +cacheSize, policy, addresses: parsed, save })
+    onRun({ cacheSize: +cacheSize, policy, addresses: parsed })
   }
 
   return (
@@ -31,6 +30,7 @@ export default function Controls({ onRun }) {
       <select value={policy} onChange={(e) => setPolicy(e.target.value)}>
         <option>LRU</option>
         <option>FIFO</option>
+        <option>LFU</option>
         <option>Random</option>
       </select>
 
@@ -46,15 +46,7 @@ export default function Controls({ onRun }) {
         <button type="submit">Run Simulation</button>
       </div>
 
-      <label></label>
-      <div>
-        <input
-          type="checkbox"
-          checked={save}
-          onChange={(e) => setSave(e.target.checked)}
-        />
-        Save run (requires MongoDB)
-      </div>
+      
     </form>
   )
 }

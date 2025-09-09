@@ -2,7 +2,6 @@ import { useState } from 'react'
 import Controls from './components/Controls.jsx'
 import StepTable from './components/StepTable.jsx'
 import Summary from './components/Summary.jsx'
-import SavedRuns from './components/SavedRuns.jsx'
 import { simulate } from './api.js'
 
 export default function App() {
@@ -30,7 +29,7 @@ export default function App() {
         </>
       )}
 
-      <SavedRuns />
+      
     </div>
   )
 }
